@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satz</title>
+  <script>
+    (function () {
+      var path = location.pathname.replace(/\/404\.html$/, "/");
+      if (!path.endsWith("/")) path = path.replace(/\/[^/]*$/, "/");
+      location.replace(path + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="./">Zurück zu Satz</a></p>
+</body>
+</html>
